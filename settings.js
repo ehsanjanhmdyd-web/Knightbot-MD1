@@ -1,12 +1,12 @@
 require('dotenv').config();
 
 const settings = {
-  packname: 'Knight Bot',
+  packname: 'EHSAN Bot',
   author: '‎',
-  botName: "Knight Bot",
-  botOwner: 'Professor', // Your name
-  ownerNumber: '919876543210', //Set your number here without + symbol, just add country code & number without any space
-  giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
+  botName: "EHSAN Bot",
+  botOwner: 'EHSAN', // Your name
+  ownerNumber: process.env.OWNER_NUMBER || '', //Set your number here without + symbol, just add country code & number without any space
+  giphyApiKey: process.env.GIPHY_API_KEY || '',
   commandMode: "public",
   maxStoreMessages: 20, 
   storeWriteInterval: 10000,

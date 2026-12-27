@@ -1,6 +1,5 @@
 # Dependencies
 node_modules/
-package-lock.json
 
 # Runtime data
 tmp/
@@ -31,3 +30,6 @@ yarn-error.log*
 *.sw?
 # Local tests
 tests/
+settings.js.bak
+package-lock.json
+settings.js.bak
